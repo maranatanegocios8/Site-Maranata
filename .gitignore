@@ -4,3 +4,6 @@
 send-email.secret.php
 .env
 .env.*
+
+# Conversas antigas do Claude (contexto local, contêm dados sensíveis)
+conversas-antigas/
