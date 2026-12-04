@@ -7,3 +7,6 @@ send-email.secret.php
 
 # Conversas antigas do Claude (contexto local, contêm dados sensíveis)
 conversas-antigas/
+
+# Template de terceiros (Aura) esquecido em assets, fora do site
+assets/filter_3E_3Crect_width__100_25_ef7da59166f5.html
