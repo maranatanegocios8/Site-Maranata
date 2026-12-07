@@ -39,3 +39,5 @@
 
 /* Guias de marketing em Jundiaí: pills clicáveis */
 a.pill{text-decoration:none;transition:border-color .2s,color .2s,background .2s}a.pill:hover,a.pill:focus-visible{border-color:rgba(155,108,255,.6);background:rgba(124,58,237,.16);color:#fff}
+/* Links dentro de textos de introdução */
+.intro a{color:#c4b5fd;text-decoration:underline;text-underline-offset:3px}.intro a:hover{color:#fff}
