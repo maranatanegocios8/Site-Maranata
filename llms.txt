@@ -53,7 +53,7 @@
 
 ## Serviços
 
-- [Todos os serviços](https://maranatamarketing.com/servicos/): Serviços da Maranata: estratégia, tráfego pago, Google Ads, Meta Ads, redes sociais, conteúdo, branding, SEO, sites, e-commerce, CRM e automação com IA.
+- [Todos os serviços](https://maranatamarketing.com/servicos/): Tráfego pago, SEO, sites, redes sociais, branding e automação com IA em um só time. Mais de 90 clientes ativos e nota 5,0 no Google. Análise gratuita.
 - [SEO para IA, AI Overviews e Busca Generativa](https://maranatamarketing.com/servicos/aiseo-e-busca-com-ia/): Estratégia de conteúdo e SEO para melhorar clareza, autoridade e elegibilidade em mecanismos de busca tradicionais e experiências de busca com IA.
 - [Automação com IA para Empresas](https://maranatamarketing.com/servicos/automacao-com-ia/): Automação com IA para atendimento, vendas e marketing: fluxos, integrações, qualificação de leads, CRM e tarefas repetitivas ligadas ao processo da empresa.
 - [Branding e Design para Empresas](https://maranatamarketing.com/servicos/branding-e-design/): Posicionamento, identidade visual, direção criativa e sistemas de marca para empresas que precisam ser reconhecidas, coerentes e percebidas com mais valor.
@@ -126,7 +126,7 @@
 - [Como Funciona o Google Ads: Leilão e Conversões](https://maranatamarketing.com/blog/como-funciona-google-ads/): Entenda como funciona Google Ads: palavras-chave, consultas, leilão, anúncios, qualidade, lances, conversões e otimização.
 - [Como Gerar Leads Qualificados para Empresas](https://maranatamarketing.com/blog/como-gerar-leads-qualificados/): Veja como melhorar a qualidade de leads alinhando público, intenção, oferta, formulário, landing page, mídia e processo comercial.
 - [Como Medir o ROI de Marketing](https://maranatamarketing.com/blog/como-medir-roi-marketing/): Aprenda a medir retorno de marketing com receita, margem, CAC, pipeline, atribuição e indicadores por etapa sem depender só de ROAS.
-- [Funil de Marketing e Vendas: Guia Prático](https://maranatamarketing.com/blog/funil-de-marketing-e-vendas/): Entenda como mapear um funil de marketing e vendas com aquisição, consideração, conversão, follow-up e retenção sem confundir etapa com ferramenta.
+- [Funil de Marketing: 5 Etapas e o Funil Ampulheta](https://maranatamarketing.com/blog/funil-de-marketing-e-vendas/): As 5 etapas do funil de marketing e vendas, da aquisição à retenção, o que é o funil ampulheta e como descobrir onde sua empresa perde clientes.
 - [Google Ads ou Meta Ads: Qual Escolher?](https://maranatamarketing.com/blog/google-ads-ou-meta-ads/): Compare Google Ads e Meta Ads por intenção, criativo, demanda, custo, jornada, remarketing e tipo de negócio para decidir onde investir primeiro.
 - [Instagram para Psicólogos: Conteúdo e Ética](https://maranatamarketing.com/blog/instagram-para-psicologos/): Guia de Instagram para psicólogos com posicionamento, pilares, Reels, carrosséis, Stories, linguagem responsável, CTA e integração com site e WhatsApp.
 - [Landing Page para Google Ads que Converte](https://maranatamarketing.com/blog/landing-page-para-google-ads/): Veja como estruturar uma landing page para Google Ads com relevância, hero, prova, CTA, mobile, velocidade e rastreamento de conversão.
@@ -145,7 +145,7 @@
 - [Quanto Custa Gestão de Tráfego Pago em 2026?](https://maranatamarketing.com/blog/quanto-custa-gestao-de-trafego-pago/): Qual o valor de uma gestão de tráfego pago: quanto custa a mão de obra, quanto investir em anúncios e quanto a Maranata cobra por Google Ads e Meta Ads.
 - [Quanto Custa Google Ads? Guia de Orçamento](https://maranatamarketing.com/blog/quanto-custa-google-ads/): Entenda quanto custa anunciar no Google Ads, o que define CPC, orçamento diário, volume de dados e quando gestão e landing page entram no custo.
 - [Quanto Investir em Tráfego Pago? Orçamento](https://maranatamarketing.com/blog/quanto-investir-em-trafego-pago/): Aprenda a definir orçamento de tráfego pago usando meta, ticket, margem, CAC, CPC/CPM, taxa de conversão e volume mínimo de teste.
-- [SEO Local e Google Meu Negócio: Guia Prático](https://maranatamarketing.com/blog/seo-local-google-meu-negocio/): Aprenda a otimizar presença local com Perfil da Empresa no Google, categorias, serviços, avaliações, site, páginas locais e consistência de informações.
+- [SEO Local no Google: Como Aparecer no Mapa](https://maranatamarketing.com/blog/seo-local-google-meu-negocio/): Passo a passo de SEO local: categorias, fotos, avaliações e site para sua empresa aparecer no mapa do Google na sua cidade, com ou sem endereço físico.
 - [SEO para E-commerce: Categorias e Produtos](https://maranatamarketing.com/blog/seo-para-ecommerce/): Guia de SEO para e-commerce com arquitetura de categorias, produtos, filtros, conteúdo, links internos, canonical, dados estruturados e indexação.
 - [SEO para Empresas: Como Funciona](https://maranatamarketing.com/blog/seo-para-empresas-como-funciona/): Guia de SEO para empresas: rastreamento, indexação, arquitetura, conteúdo, links internos, autoridade, Search Console e evolução orgânica.
 - [Site ou Landing Page: Qual Escolher?](https://maranatamarketing.com/blog/site-ou-landing-page/): Compare site institucional e landing page por objetivo, SEO, mídia paga, conversão, conteúdo, autoridade e momento da empresa.
