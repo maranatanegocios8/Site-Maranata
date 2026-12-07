@@ -545,6 +545,13 @@
       outline: none;
     }
 
+    /* Mobile: fundo animado mais suave para o texto ficar legível */
+    @media (max-width: 767px) {
+      .aura-background-component.fixed {
+        opacity: 0.45;
+      }
+    }
+
     /* Respeita preferência por menos movimento */
     @media (prefers-reduced-motion: reduce) {
       *, ::before, ::after {
