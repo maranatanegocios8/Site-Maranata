@@ -36,3 +36,6 @@
 .case-card .case-stat{display:block;font-size:34px;line-height:1.1;letter-spacing:-.03em;color:#fff;margin:4px 0 10px;position:relative}
 .foot-local{margin:14px 0 6px;font-size:13px;color:#aaa3b6}.footer a.foot-wa{display:inline-block;margin:4px 0 10px;font-size:13px;color:#d9ccff}.foot-social{display:flex;flex-wrap:wrap;gap:8px 16px}.footer .foot-social a{display:inline-block;margin:0;font-size:13px;color:#8f8799}.footer .foot-social a:hover,.footer a.foot-wa:hover{color:var(--primary2)}
 @media(max-width:600px){.author-box{flex-direction:column;gap:14px}.mid-cta{padding:22px}.mid-cta-actions .btn{width:100%}}
+
+/* Guias de marketing em Jundiaí: pills clicáveis */
+a.pill{text-decoration:none;transition:border-color .2s,color .2s,background .2s}a.pill:hover,a.pill:focus-visible{border-color:rgba(155,108,255,.6);background:rgba(124,58,237,.16);color:#fff}
